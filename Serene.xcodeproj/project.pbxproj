@@ -7,9 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		28463341AD4EAACFBD35B0CC /* Pods_Serene.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F15F24382191184A8179913F /* Pods_Serene.framework */; };
+		D90001AE2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001AB2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m */; };
+		D90001AF2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001AC2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m */; };
+		D90001C72FC86DB000EBDBD0 /* UIFont+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C22FC86DB000EBDBD0 /* UIFont+Serene.m */; };
+		D90001C82FC86DB000EBDBD0 /* NSDate+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C32FC86DB000EBDBD0 /* NSDate+Serene.m */; };
+		D90001C92FC86DB000EBDBD0 /* UIColor+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C42FC86DB000EBDBD0 /* UIColor+Serene.m */; };
 		D9CBA5062FC5AEAD00DD33E4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */; };
 		D9CBA5092FC5AEAE00DD33E4 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA5082FC5AEAE00DD33E4 /* SceneDelegate.m */; };
-		D9CBA50C2FC5AEAE00DD33E4 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA50B2FC5AEAE00DD33E4 /* ViewController.m */; };
 		D9CBA50F2FC5AEAF00DD33E4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D9CBA50D2FC5AEAF00DD33E4 /* Main.storyboard */; };
 		D9CBA5122FC5AEB200DD33E4 /* Serene.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA5102FC5AEB200DD33E4 /* Serene.xcdatamodeld */; };
 		D9CBA5142FC5AEC600DD33E4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D9CBA5132FC5AEC600DD33E4 /* Assets.xcassets */; };
@@ -38,13 +43,24 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2BCAF44D82B99C3E8ACFA87B /* Pods-Serene.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Serene.debug.xcconfig"; path = "Target Support Files/Pods-Serene/Pods-Serene.debug.xcconfig"; sourceTree = "<group>"; };
+		2EC30CB15CA57336D9FDDCB0 /* Pods-Serene.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Serene.release.xcconfig"; path = "Target Support Files/Pods-Serene/Pods-Serene.release.xcconfig"; sourceTree = "<group>"; };
+		D90001AA2FC622B300EBDBD0 /* SRNTask+CoreDataClass.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "SRNTask+CoreDataClass.h"; sourceTree = "<group>"; };
+		D90001AB2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "SRNTask+CoreDataProperties.m"; sourceTree = "<group>"; };
+		D90001AC2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "SRNTask+CoreDataClass.m"; sourceTree = "<group>"; };
+		D90001AD2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "SRNTask+CoreDataProperties.h"; sourceTree = "<group>"; };
+		D90001C02FC86D9E00EBDBD0 /* SRNConstants.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRNConstants.h; sourceTree = "<group>"; };
+		D90001C12FC86DB000EBDBD0 /* NSDate+Serene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate+Serene.h"; sourceTree = "<group>"; };
+		D90001C22FC86DB000EBDBD0 /* UIFont+Serene.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIFont+Serene.m"; sourceTree = "<group>"; };
+		D90001C32FC86DB000EBDBD0 /* NSDate+Serene.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate+Serene.m"; sourceTree = "<group>"; };
+		D90001C42FC86DB000EBDBD0 /* UIColor+Serene.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Serene.m"; sourceTree = "<group>"; };
+		D90001C52FC86DB000EBDBD0 /* UIFont+Serene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIFont+Serene.h"; sourceTree = "<group>"; };
+		D90001C62FC86DB000EBDBD0 /* UIColor+Serene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIColor+Serene.h"; sourceTree = "<group>"; };
 		D9CBA5012FC5AEAD00DD33E4 /* Serene.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Serene.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9CBA5042FC5AEAD00DD33E4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		D9CBA5072FC5AEAE00DD33E4 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		D9CBA5082FC5AEAE00DD33E4 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
-		D9CBA50A2FC5AEAE00DD33E4 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		D9CBA50B2FC5AEAE00DD33E4 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		D9CBA50E2FC5AEAF00DD33E4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		D9CBA5112FC5AEB200DD33E4 /* Serene.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Serene.xcdatamodel; sourceTree = "<group>"; };
 		D9CBA5132FC5AEC600DD33E4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -56,6 +72,7 @@
 		D9CBA5292FC5AEC900DD33E4 /* SereneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SereneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9CBA52D2FC5AECA00DD33E4 /* SereneUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SereneUITests.m; sourceTree = "<group>"; };
 		D9CBA52F2FC5AECB00DD33E4 /* SereneUITestsLaunchTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SereneUITestsLaunchTests.m; sourceTree = "<group>"; };
+		F15F24382191184A8179913F /* Pods_Serene.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Serene.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -63,6 +80,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				28463341AD4EAACFBD35B0CC /* Pods_Serene.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +101,99 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		D90001B02FC86A6700EBDBD0 /* DataSource */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = DataSource;
+			sourceTree = "<group>";
+		};
+		D90001B22FC86C1000EBDBD0 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				D90001B42FC86CAC00EBDBD0 /* Extensions */,
+				D90001B32FC86C9A00EBDBD0 /* Constants */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		D90001B32FC86C9A00EBDBD0 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				D90001C02FC86D9E00EBDBD0 /* SRNConstants.h */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		D90001B42FC86CAC00EBDBD0 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				D90001C12FC86DB000EBDBD0 /* NSDate+Serene.h */,
+				D90001C32FC86DB000EBDBD0 /* NSDate+Serene.m */,
+				D90001C62FC86DB000EBDBD0 /* UIColor+Serene.h */,
+				D90001C42FC86DB000EBDBD0 /* UIColor+Serene.m */,
+				D90001C52FC86DB000EBDBD0 /* UIFont+Serene.h */,
+				D90001C22FC86DB000EBDBD0 /* UIFont+Serene.m */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		D94323672FC5EC700091EC18 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D9CBA53C2FC5B96900DD33E4 /* App */,
+				D94323692FC5EC960091EC18 /* Routing */,
+				D94323682FC5EC7E0091EC18 /* DI */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D94323682FC5EC7E0091EC18 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		D94323692FC5EC960091EC18 /* Routing */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Routing;
+			sourceTree = "<group>";
+		};
+		D943236A2FC5EEBF0091EC18 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		D943236B2FC5EEC40091EC18 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		D943236D2FC5EEDC0091EC18 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		D943236E2FC61F140091EC18 /* DataCore */ = {
+			isa = PBXGroup;
+			children = (
+				D90001AA2FC622B300EBDBD0 /* SRNTask+CoreDataClass.h */,
+				D90001AC2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m */,
+				D90001AD2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.h */,
+				D90001AB2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m */,
+			);
+			path = DataCore;
+			sourceTree = "<group>";
+		};
 		D9CBA4F82FC5AEAC00DD33E4 = {
 			isa = PBXGroup;
 			children = (
@@ -90,6 +201,8 @@
 				D9CBA5222FC5AEC800DD33E4 /* SereneTests */,
 				D9CBA52C2FC5AEC900DD33E4 /* SereneUITests */,
 				D9CBA5022FC5AEAD00DD33E4 /* Products */,
+				EAC2E17D63AD0DFA1B8C3308 /* Pods */,
+				F8AA038FE1FAC752146B8275 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -106,12 +219,11 @@
 		D9CBA5032FC5AEAD00DD33E4 /* Serene */ = {
 			isa = PBXGroup;
 			children = (
-				D9CBA5042FC5AEAD00DD33E4 /* AppDelegate.h */,
-				D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */,
-				D9CBA5072FC5AEAE00DD33E4 /* SceneDelegate.h */,
-				D9CBA5082FC5AEAE00DD33E4 /* SceneDelegate.m */,
-				D9CBA50A2FC5AEAE00DD33E4 /* ViewController.h */,
-				D9CBA50B2FC5AEAE00DD33E4 /* ViewController.m */,
+				D94323672FC5EC700091EC18 /* Core */,
+				D9CBA53D2FC5B98100DD33E4 /* Data */,
+				D9CBA53E2FC5B99000DD33E4 /* Domain */,
+				D9CBA53F2FC5B9A400DD33E4 /* Presentation */,
+				D90001B22FC86C1000EBDBD0 /* Common */,
 				D9CBA50D2FC5AEAF00DD33E4 /* Main.storyboard */,
 				D9CBA5132FC5AEC600DD33E4 /* Assets.xcassets */,
 				D9CBA5152FC5AEC700DD33E4 /* LaunchScreen.storyboard */,
@@ -139,6 +251,60 @@
 			path = SereneUITests;
 			sourceTree = "<group>";
 		};
+		D9CBA53C2FC5B96900DD33E4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D9CBA5042FC5AEAD00DD33E4 /* AppDelegate.h */,
+				D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */,
+				D9CBA5072FC5AEAE00DD33E4 /* SceneDelegate.h */,
+				D9CBA5082FC5AEAE00DD33E4 /* SceneDelegate.m */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D9CBA53D2FC5B98100DD33E4 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				D943236E2FC61F140091EC18 /* DataCore */,
+				D90001B02FC86A6700EBDBD0 /* DataSource */,
+				D943236B2FC5EEC40091EC18 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		D9CBA53E2FC5B99000DD33E4 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				D943236D2FC5EEDC0091EC18 /* UseCases */,
+				D943236A2FC5EEBF0091EC18 /* Repositories */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		D9CBA53F2FC5B9A400DD33E4 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		EAC2E17D63AD0DFA1B8C3308 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2BCAF44D82B99C3E8ACFA87B /* Pods-Serene.debug.xcconfig */,
+				2EC30CB15CA57336D9FDDCB0 /* Pods-Serene.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F8AA038FE1FAC752146B8275 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F15F24382191184A8179913F /* Pods_Serene.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -146,9 +312,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D9CBA5332FC5AECB00DD33E4 /* Build configuration list for PBXNativeTarget "Serene" */;
 			buildPhases = (
+				7B6243C9F9035904DCB94DE2 /* [CP] Check Pods Manifest.lock */,
 				D9CBA4FD2FC5AEAD00DD33E4 /* Sources */,
 				D9CBA4FE2FC5AEAD00DD33E4 /* Frameworks */,
 				D9CBA4FF2FC5AEAD00DD33E4 /* Resources */,
+				DD0BF92D728C1452E405AFB7 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -264,16 +432,62 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		7B6243C9F9035904DCB94DE2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Serene-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DD0BF92D728C1452E405AFB7 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Serene/Pods-Serene-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Serene/Pods-Serene-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Serene/Pods-Serene-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		D9CBA4FD2FC5AEAD00DD33E4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				D9CBA51A2FC5AEC800DD33E4 /* main.m in Sources */,
-				D9CBA50C2FC5AEAE00DD33E4 /* ViewController.m in Sources */,
+				D90001AE2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m in Sources */,
 				D9CBA5122FC5AEB200DD33E4 /* Serene.xcdatamodeld in Sources */,
+				D90001C92FC86DB000EBDBD0 /* UIColor+Serene.m in Sources */,
 				D9CBA5062FC5AEAD00DD33E4 /* AppDelegate.m in Sources */,
+				D90001AF2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m in Sources */,
 				D9CBA5092FC5AEAE00DD33E4 /* SceneDelegate.m in Sources */,
+				D90001C82FC86DB000EBDBD0 /* NSDate+Serene.m in Sources */,
+				D90001C72FC86DB000EBDBD0 /* UIFont+Serene.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -441,6 +655,7 @@
 		};
 		D9CBA5342FC5AECB00DD33E4 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2BCAF44D82B99C3E8ACFA87B /* Pods-Serene.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -467,6 +682,7 @@
 		};
 		D9CBA5352FC5AECB00DD33E4 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2EC30CB15CA57336D9FDDCB0 /* Pods-Serene.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
