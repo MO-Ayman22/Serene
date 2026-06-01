@@ -13,6 +13,11 @@
 		D90001C72FC86DB000EBDBD0 /* UIFont+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C22FC86DB000EBDBD0 /* UIFont+Serene.m */; };
 		D90001C82FC86DB000EBDBD0 /* NSDate+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C32FC86DB000EBDBD0 /* NSDate+Serene.m */; };
 		D90001C92FC86DB000EBDBD0 /* UIColor+Serene.m in Sources */ = {isa = PBXBuildFile; fileRef = D90001C42FC86DB000EBDBD0 /* UIColor+Serene.m */; };
+		D93806222FCC0CFB00588411 /* MainTabBarController.m in Sources */ = {isa = PBXBuildFile; fileRef = D93806212FCC0CFB00588411 /* MainTabBarController.m */; };
+		D955B84F2FCCA255009D069A /* OnboardingViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = D955B84E2FCCA255009D069A /* OnboardingViewModel.m */; };
+		D955B8522FCCA2EA009D069A /* OnboardingPageViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D955B8512FCCA2EA009D069A /* OnboardingPageViewController.m */; };
+		D955B8552FCCA3B8009D069A /* OnboardingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D955B8542FCCA3B8009D069A /* OnboardingViewController.m */; };
+		D955B8682FCDD305009D069A /* Onboarding.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D955B8672FCDD305009D069A /* Onboarding.storyboard */; };
 		D9CBA5062FC5AEAD00DD33E4 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */; };
 		D9CBA5092FC5AEAE00DD33E4 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D9CBA5082FC5AEAE00DD33E4 /* SceneDelegate.m */; };
 		D9CBA50F2FC5AEAF00DD33E4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D9CBA50D2FC5AEAF00DD33E4 /* Main.storyboard */; };
@@ -56,6 +61,15 @@
 		D90001C42FC86DB000EBDBD0 /* UIColor+Serene.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Serene.m"; sourceTree = "<group>"; };
 		D90001C52FC86DB000EBDBD0 /* UIFont+Serene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIFont+Serene.h"; sourceTree = "<group>"; };
 		D90001C62FC86DB000EBDBD0 /* UIColor+Serene.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIColor+Serene.h"; sourceTree = "<group>"; };
+		D93806202FCC0CFB00588411 /* MainTabBarController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MainTabBarController.h; sourceTree = "<group>"; };
+		D93806212FCC0CFB00588411 /* MainTabBarController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MainTabBarController.m; sourceTree = "<group>"; };
+		D955B84D2FCCA255009D069A /* OnboardingViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OnboardingViewModel.h; sourceTree = "<group>"; };
+		D955B84E2FCCA255009D069A /* OnboardingViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OnboardingViewModel.m; sourceTree = "<group>"; };
+		D955B8502FCCA2EA009D069A /* OnboardingPageViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OnboardingPageViewController.h; sourceTree = "<group>"; };
+		D955B8512FCCA2EA009D069A /* OnboardingPageViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OnboardingPageViewController.m; sourceTree = "<group>"; };
+		D955B8532FCCA3B8009D069A /* OnboardingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OnboardingViewController.h; sourceTree = "<group>"; };
+		D955B8542FCCA3B8009D069A /* OnboardingViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OnboardingViewController.m; sourceTree = "<group>"; };
+		D955B8672FCDD305009D069A /* Onboarding.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Onboarding.storyboard; sourceTree = "<group>"; };
 		D9CBA5012FC5AEAD00DD33E4 /* Serene.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Serene.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9CBA5042FC5AEAD00DD33E4 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		D9CBA5052FC5AEAD00DD33E4 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -138,6 +152,15 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
+		D938061F2FCC0CBE00588411 /* MainTabBar */ = {
+			isa = PBXGroup;
+			children = (
+				D93806202FCC0CFB00588411 /* MainTabBarController.h */,
+				D93806212FCC0CFB00588411 /* MainTabBarController.m */,
+			);
+			path = MainTabBar;
+			sourceTree = "<group>";
+		};
 		D94323672FC5EC700091EC18 /* Core */ = {
 			isa = PBXGroup;
 			children = (
@@ -194,6 +217,35 @@
 			path = DataCore;
 			sourceTree = "<group>";
 		};
+		D955B8472FCCA169009D069A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				D955B84C2FCCA23C009D069A /* View */,
+				D955B84B2FCCA230009D069A /* ViewModel */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		D955B84B2FCCA230009D069A /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				D955B84D2FCCA255009D069A /* OnboardingViewModel.h */,
+				D955B84E2FCCA255009D069A /* OnboardingViewModel.m */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		D955B84C2FCCA23C009D069A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D955B8502FCCA2EA009D069A /* OnboardingPageViewController.h */,
+				D955B8512FCCA2EA009D069A /* OnboardingPageViewController.m */,
+				D955B8532FCCA3B8009D069A /* OnboardingViewController.h */,
+				D955B8542FCCA3B8009D069A /* OnboardingViewController.m */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
 		D9CBA4F82FC5AEAC00DD33E4 = {
 			isa = PBXGroup;
 			children = (
@@ -230,6 +282,7 @@
 				D9CBA5182FC5AEC700DD33E4 /* Info.plist */,
 				D9CBA5192FC5AEC800DD33E4 /* main.m */,
 				D9CBA5102FC5AEB200DD33E4 /* Serene.xcdatamodeld */,
+				D955B8672FCDD305009D069A /* Onboarding.storyboard */,
 			);
 			path = Serene;
 			sourceTree = "<group>";
@@ -284,6 +337,8 @@
 		D9CBA53F2FC5B9A400DD33E4 /* Presentation */ = {
 			isa = PBXGroup;
 			children = (
+				D955B8472FCCA169009D069A /* Onboarding */,
+				D938061F2FCC0CBE00588411 /* MainTabBar */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -413,6 +468,7 @@
 				D9CBA5172FC5AEC700DD33E4 /* LaunchScreen.storyboard in Resources */,
 				D9CBA5142FC5AEC600DD33E4 /* Assets.xcassets in Resources */,
 				D9CBA50F2FC5AEAF00DD33E4 /* Main.storyboard in Resources */,
+				D955B8682FCDD305009D069A /* Onboarding.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -479,12 +535,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D955B8522FCCA2EA009D069A /* OnboardingPageViewController.m in Sources */,
 				D9CBA51A2FC5AEC800DD33E4 /* main.m in Sources */,
 				D90001AE2FC622B300EBDBD0 /* SRNTask+CoreDataProperties.m in Sources */,
 				D9CBA5122FC5AEB200DD33E4 /* Serene.xcdatamodeld in Sources */,
 				D90001C92FC86DB000EBDBD0 /* UIColor+Serene.m in Sources */,
+				D955B8552FCCA3B8009D069A /* OnboardingViewController.m in Sources */,
 				D9CBA5062FC5AEAD00DD33E4 /* AppDelegate.m in Sources */,
+				D955B84F2FCCA255009D069A /* OnboardingViewModel.m in Sources */,
 				D90001AF2FC622B300EBDBD0 /* SRNTask+CoreDataClass.m in Sources */,
+				D93806222FCC0CFB00588411 /* MainTabBarController.m in Sources */,
 				D9CBA5092FC5AEAE00DD33E4 /* SceneDelegate.m in Sources */,
 				D90001C82FC86DB000EBDBD0 /* NSDate+Serene.m in Sources */,
 				D90001C72FC86DB000EBDBD0 /* UIFont+Serene.m in Sources */,
